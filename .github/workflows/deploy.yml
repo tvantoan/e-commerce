@@ -1,0 +1,35 @@
+name: Deploy to Host
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    environment: production
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USER }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: ${{ secrets.SSH_PORT || 22 }}
+          script: |
+            cd e-commerce
+            git fetch origin main
+            git reset --hard origin/main
+            printf "%s" "${{ secrets.ENV_FILE }}" > .env
+            export NVM_DIR="$HOME/.nvm"
+            [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+            nvm use 22
+            node -v
+            npm -v
+            npm i
+            npm run build
+            pm2 reload ecosystem.config.js
+            echo "Deploy successful!"
