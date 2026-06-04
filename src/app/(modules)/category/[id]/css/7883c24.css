@@ -1,0 +1,21 @@
+.block-top-sliding-banner {
+  margin-bottom: 24px;
+}
+
+.block-top-sliding-banner .block-sliding:first-of-type {
+  margin-right: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  .block-top-sliding-banner {
+    margin-bottom: 0;
+  }
+
+  .block-top-sliding-banner .block-sliding {
+    width: 100%;
+  }
+
+  .block-top-sliding-banner .reverseBanner {
+    display: none;
+  }
+}

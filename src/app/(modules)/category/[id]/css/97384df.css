@@ -1,0 +1,92 @@
+#teleport-modal #change-province header.change-province-header {
+  align-items: center;
+  background-color: #d70018;
+  display: flex;
+  padding: 10px;
+}
+#teleport-modal
+  #change-province
+  header.change-province-header
+  #inputSearchProvince {
+  margin-right: 10px;
+  width: 100%;
+}
+#teleport-modal
+  #change-province
+  header.change-province-header
+  #inputSearchProvince
+  input:focus {
+  border-color: #b62616;
+  box-shadow: 0 0 0 0.125em #b62516;
+}
+#teleport-modal #change-province header.change-province-header .button {
+  background-color: transparent;
+  border: 0;
+  color: #fff;
+  font-weight: 600;
+  padding: 0;
+}
+#teleport-modal
+  #change-province
+  header.change-province-header
+  .control.has-icons-left
+  .icon {
+  height: auto;
+  top: 58%;
+  transform: translateY(-50%);
+}
+#teleport-modal #change-province .teleport-modal_content {
+  padding: 10px;
+}
+#teleport-modal #change-province .teleport-modal_content::-webkit-scrollbar {
+  background: #f2f2f2;
+  border-radius: 0 0 10px 0;
+  width: 6px;
+}
+#teleport-modal
+  #change-province
+  .teleport-modal_content::-webkit-scrollbar-thumb {
+  background: #b6b3b3;
+  border-radius: 10px;
+}
+#teleport-modal #change-province .teleport-modal_content .menu .menu-label {
+  text-transform: inherit;
+}
+#teleport-modal #change-province .teleport-modal_content .menu ul.menu-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#teleport-modal
+  #change-province
+  .teleport-modal_content
+  .menu
+  ul.menu-list
+  li
+  a {
+  align-items: center;
+  border-bottom: 1px solid #f1f1f1;
+  display: flex;
+  font-size: 14px;
+  height: 40px;
+  justify-content: space-between;
+  width: 90%;
+}
+#teleport-modal
+  #change-province
+  .teleport-modal_content
+  .menu
+  ul.menu-list
+  li
+  a:hover {
+  background-color: rgba(214, 0, 25, 0.09);
+}
+#teleport-modal
+  #change-province
+  .teleport-modal_content
+  .menu
+  ul.menu-list
+  li
+  a
+  .icon {
+  color: #d91e18;
+}

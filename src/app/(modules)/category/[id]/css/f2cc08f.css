@@ -1,0 +1,174 @@
+.box-cookie-consent {
+  position: relative;
+}
+
+.box-cookie-consent .title {
+  align-items: center;
+  color: #27272a;
+  display: flex;
+  font-size: 16px;
+  font-weight: 700;
+  gap: 2px;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.box-cookie-consent .title .icon-cookie {
+  height: 30px;
+  width: 30px;
+}
+
+.box-cookie-consent .btn-back {
+  align-items: center;
+  background-color: #f2f2f3;
+  border: none;
+  border-radius: 100px;
+  display: flex;
+  height: 20px;
+  justify-content: center;
+  left: 0;
+  padding: 0;
+  position: absolute;
+  top: 0;
+  width: 20px;
+}
+
+.box-cookie-consent .btn-back:hover {
+  opacity: 0.9;
+}
+
+.box-cookie-consent .btn-back svg {
+  height: 14px;
+  width: 14px;
+}
+
+.box-cookie-consent .description {
+  color: #1d1d20;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.box-cookie-consent .description .link-policy {
+  color: #3b82f6;
+  font-weight: 600;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.box-cookie-consent .description .link-policy:hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.box-cookie-consent .list-options {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 16px;
+}
+
+.box-cookie-consent .list-options .cookie-option {
+  align-items: center;
+  color: #1d1d20;
+  display: flex;
+  font-size: 14px;
+  gap: 4px;
+  justify-content: space-between;
+}
+
+.box-cookie-consent .btn-group {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.box-cookie-consent .btn-group .btn {
+  border-radius: 8px;
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+}
+
+.box-cookie-consent .btn-group .btn.btn-outline {
+  background-color: #fff;
+  border: 1px solid #cfcfd3;
+  color: #1d1d20;
+}
+
+.box-cookie-consent .btn-group .btn.btn-outline:hover {
+  background-color: #f9f9fa;
+  border-color: #b3b3b8;
+}
+
+.box-cookie-consent .btn-group .btn.btn-solid {
+  background-color: #d70018;
+  border: none;
+  color: #fff;
+}
+
+.box-cookie-consent .btn-group .btn.btn-solid:hover {
+  opacity: 0.8;
+}
+
+@media screen and (max-width: 768px) {
+  .box-cookie-consent .title {
+    font-size: 14px;
+  }
+}
+
+.switch-wrapper {
+  display: inline-block;
+  height: 20px;
+}
+
+.switch-wrapper:hover {
+  opacity: 0.8;
+}
+
+.switch-wrapper .switch-input {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+  display: none;
+  margin: 0;
+  padding: 0;
+}
+
+.switch-wrapper .switch-input:checked + .switch-label {
+  background-color: #1890ff;
+}
+
+.switch-wrapper .switch-input:checked + .switch-label .switch-toggle {
+  transform: translateX(12px);
+}
+
+.switch-wrapper .switch-label {
+  align-items: center;
+  background-color: #d0d0d0;
+  border-radius: 12px;
+  cursor: pointer;
+  display: inline-flex;
+  height: 20px;
+  padding: 2px;
+  transition: background-color 0.3s ease;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  width: 32px;
+}
+
+.switch-wrapper .switch-label:active {
+  opacity: 0.8;
+}
+
+.switch-wrapper .switch-toggle {
+  background-color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  height: 16px;
+  transition: transform 0.15s ease;
+  width: 16px;
+}

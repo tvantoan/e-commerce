@@ -1,0 +1,53 @@
+.question[data-v-41878334] {
+  width: 100%;
+}
+
+.question .question-title[data-v-41878334] {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.question .question-content[data-v-41878334] {
+  color: #71717a;
+  font-size: 16px;
+  margin: 4px 0 16px;
+}
+
+.question .btn-send-question[data-v-41878334] {
+  align-items: center;
+  background: #d70018;
+  border-radius: 8px;
+  color: #fff;
+  display: flex;
+  font-size: 16px;
+  font-weight: 500;
+  gap: 4px;
+  height: 48px;
+  justify-content: center;
+  width: 100%;
+}
+
+.question .btn-send-question svg[data-v-41878334] {
+  height: 22px;
+  width: 22px;
+}
+
+#modal-comment.teleport-modal_main
+  .teleport-modal_content
+  .question[data-v-41878334] {
+  background: #fff;
+  border-radius: 16px;
+  margin-bottom: 10px;
+  padding: 12px;
+}
+
+@media screen and (max-width: 540px) {
+  .question .question-title[data-v-41878334] {
+    font-size: 16px;
+  }
+
+  .question .question-content[data-v-41878334] {
+    font-size: 12px;
+    margin: 4px 0 16px;
+  }
+}

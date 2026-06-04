@@ -1,0 +1,42 @@
+#teleport-modal.teleport-modal-cookie-consent {
+  -webkit-backdrop-filter: initial;
+  backdrop-filter: none;
+  background: transparent;
+  border-radius: 16px;
+  bottom: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  left: 32px;
+  padding: 0;
+  right: auto;
+  top: auto;
+}
+
+#teleport-modal.teleport-modal-cookie-consent .teleport-modal_main {
+  border-radius: 16px;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+
+#teleport-modal.teleport-modal-cookie-consent
+  .teleport-modal_main
+  .teleport-modal_content {
+  padding: 16px;
+}
+
+#teleport-drawer:has(#cookie-consent) {
+  -webkit-backdrop-filter: initial;
+  backdrop-filter: none;
+  background-color: transparent;
+  border-radius: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.49);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  top: auto;
+}
+
+#teleport-drawer:has(#cookie-consent) .teleport-drawer_header {
+  display: none;
+}
+
+#teleport-drawer:has(#cookie-consent) .teleport-drawer_content {
+  padding: 16px;
+}

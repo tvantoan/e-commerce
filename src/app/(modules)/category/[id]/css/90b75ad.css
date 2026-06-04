@@ -1,0 +1,85 @@
+.modal-noti .modal-overlay[data-v-064d648a] {
+  -webkit-backdrop-filter: blur(1px);
+  backdrop-filter: blur(1px);
+  background-color: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  left: 0;
+  position: fixed;
+  top: 30px;
+  width: 100vw;
+  z-index: 999;
+}
+
+.modal-noti .modal-main[data-v-064d648a] {
+  height: 800px;
+  max-height: 70vh;
+  padding: 10px 0;
+  position: fixed;
+  right: 50%;
+  top: 65px;
+  transform: translateX(600px);
+  width: 350px;
+  z-index: 1000;
+}
+
+.modal-noti .modal-main[data-v-064d648a]:before {
+  border-bottom: 9px solid #fff;
+  border-left: 9px solid transparent;
+  border-right: 9px solid transparent;
+  content: "";
+  height: 0;
+  position: absolute;
+  right: 25px;
+  top: 2px;
+  width: 0;
+}
+
+.modal-noti .modal-main__wrapper[data-v-064d648a] {
+  background-color: #fff;
+  border-radius: 10px;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.modal-noti.bannerTopHead .modal-main[data-v-064d648a] {
+  top: 105px;
+}
+
+.modal-noti.topBarHeader .modal-main[data-v-064d648a] {
+  top: 95px;
+}
+
+.modal-noti.bannerTopHead.topBarHeader .modal-main[data-v-064d648a] {
+  top: 135px;
+}
+
+@media screen and (max-width: 1200px) {
+  .modal-noti .modal-overlay[data-v-064d648a] {
+    top: 0;
+  }
+
+  .modal-noti .modal-main[data-v-064d648a] {
+    right: 10px;
+    transform: none;
+  }
+}
+
+.fade-enter-active[data-v-064d648a] {
+  animation: face-in-064d648a 0.3s;
+}
+
+.fade-leave-active[data-v-064d648a] {
+  animation: face-in-064d648a 0.3s reverse;
+}
+
+@keyframes face-in-064d648a {
+  0% {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

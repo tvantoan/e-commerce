@@ -1,0 +1,56 @@
+.price-filter[data-v-bfe8053a] {
+  align-items: center;
+  background-color: #fff;
+  border-radius: 8px;
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.price-input-group[data-v-bfe8053a] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.price-input-group label[data-v-bfe8053a] {
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input-wrapper[data-v-bfe8053a] {
+  align-items: center;
+  display: flex;
+  position: relative;
+}
+
+.price-input[data-v-bfe8053a] {
+  border: 1px solid #cfcfd3;
+  border-radius: 6px;
+  flex: 1;
+  font-size: 16px;
+  outline: none;
+  padding: 8px 55px 8px 16px;
+  text-align: right;
+  transition: border-color 0.2s ease;
+  width: calc(50% - 20px);
+}
+
+.price-input[data-v-bfe8053a]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.currency-suffix[data-v-bfe8053a] {
+  background-color: transparent;
+  color: #666;
+  font-size: 16px;
+  pointer-events: none;
+  position: absolute;
+  right: 12px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  z-index: 1;
+}

@@ -1,0 +1,177 @@
+.block-sliding {
+  width: calc(50% - 5px);
+}
+
+.block-sliding .banner-slide {
+  border-radius: 5px;
+  box-shadow:
+    0 1px 2px 0 rgba(60, 64, 67, 0.1),
+    0 2px 6px 2px rgba(60, 64, 67, 0.15);
+}
+
+.block-sliding .banner-slide.swiper-container .swiper-wrapper .swiper-slide {
+  border-radius: 5px;
+  display: flex;
+}
+
+.block-sliding
+  .banner-slide.swiper-container
+  .swiper-wrapper
+  .swiper-slide
+  .banner-img {
+  display: flex;
+}
+
+.block-sliding .banner-slide.swiper-container .swiper-pagination {
+  bottom: 0;
+}
+
+.block-sliding
+  .banner-slide.swiper-container
+  .swiper-pagination
+  .swiper-pagination-bullet {
+  background-color: #e4e4e7;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.block-sliding
+  .banner-slide.swiper-container
+  .swiper-pagination
+  .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  background-color: #d70018;
+  border-radius: 50px;
+  width: 20px;
+}
+
+.block-sliding .banner-slide .swiper-button-prev {
+  border-radius: 0 100px 100px 0;
+  left: 0;
+  padding-left: 0;
+}
+
+.block-sliding .banner-slide .swiper-button-next {
+  border-radius: 100px 0 0 100px;
+  padding-right: 0;
+  right: 0;
+}
+
+.block-sliding .banner-slide .swiper-button-next,
+.block-sliding .banner-slide .swiper-button-prev {
+  background-color: #fff;
+  box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.2);
+  font-size: 1.8rem;
+  height: 60px;
+  margin: 0 0 10px;
+  opacity: 0;
+  outline: none;
+  top: calc(50% - 30px);
+  transition: 0.3s;
+  width: 30px;
+}
+
+.block-sliding .banner-slide .swiper-button-next .icon,
+.block-sliding .banner-slide .swiper-button-prev .icon {
+  width: 15px;
+}
+
+.block-sliding .banner-slide .swiper-button-next .icon svg,
+.block-sliding .banner-slide .swiper-button-prev .icon svg {
+  fill: #707070;
+}
+
+.block-sliding .banner-slide .swiper-button-next.swiper-button-disabled,
+.block-sliding .banner-slide .swiper-button-next:after,
+.block-sliding .banner-slide .swiper-button-prev.swiper-button-disabled,
+.block-sliding .banner-slide .swiper-button-prev:after {
+  display: none;
+}
+
+.block-sliding .banner-slide:hover .swiper-button-next,
+.block-sliding .banner-slide:hover .swiper-button-prev,
+.block-sliding
+  .banner-slide:hover
+  .swiper-pagination
+  .swiper-pagination-bullet {
+  opacity: 0.7;
+}
+
+@media screen and (max-width: 768px) {
+  .block-sliding .banner-slide {
+    border-radius: 0;
+    border-radius: initial;
+    box-shadow: none;
+  }
+
+  .block-sliding
+    .banner-slide.swiper-container
+    .swiper-wrapper
+    .swiper-slide
+    a.banner-img,
+  .block-sliding
+    .banner-slide.swiper-container
+    .swiper-wrapper
+    .swiper-slide
+    a.banner-img
+    img {
+    width: 100%;
+  }
+
+  .block-sliding
+    .banner-slide.swiper-container
+    .swiper-pagination.swiper-pagination-clickable.swiper-pagination-bullets {
+    align-items: center;
+    display: flex;
+    gap: 2px;
+    justify-content: center;
+    margin: 8px 0;
+    opacity: 1;
+    position: static;
+  }
+
+  .block-sliding
+    .banner-slide.swiper-container
+    .swiper-pagination.swiper-pagination-clickable.swiper-pagination-bullets
+    .swiper-pagination-bullet {
+    background-color: #e4e4e7;
+    height: 2px;
+    margin: 0;
+    opacity: 1;
+    width: 8px;
+  }
+
+  .block-sliding
+    .banner-slide.swiper-container
+    .swiper-pagination.swiper-pagination-clickable.swiper-pagination-bullets
+    .swiper-pagination-bullet.swiper-pagination-bullet-active {
+    background-color: #d70018;
+    border-radius: 50px;
+    width: 16px;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .block-sliding {
+    width: 100%;
+  }
+
+  .block-sliding .banner-slide.swiper-container .swiper-wrapper .swiper-slide {
+    box-shadow:
+      0 1px 2px 0 rgba(60, 64, 67, 0.1),
+      0 2px 6px 2px rgba(60, 64, 67, 0.15);
+    display: flex;
+    overflow: hidden;
+  }
+
+  .block-sliding .banner-slide:hover .swiper-button-next,
+  .block-sliding .banner-slide:hover .swiper-button-prev {
+    opacity: 0;
+  }
+
+  .block-sliding
+    .banner-slide:not(:hover)
+    .swiper-pagination
+    .swiper-pagination-bullet {
+    opacity: 1;
+  }
+}

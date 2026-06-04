@@ -1,0 +1,81 @@
+#boxFAQ {
+  margin: 24px auto;
+}
+
+#boxFAQ .title {
+  color: #1d1d20;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+#boxFAQ .accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#boxFAQ .accordion .accordion-item {
+  background-color: #f7f7f8;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 8px 16px;
+  transition: 0.3s;
+}
+
+#boxFAQ .accordion .accordion-item:hover {
+  background-color: #eaeaea;
+}
+
+#boxFAQ .accordion .accordion-item .accordion-label {
+  align-items: center;
+  color: #1d1d20;
+  display: flex;
+  font-size: 14px;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+#boxFAQ .accordion .accordion-item .accordion-label h3,
+#boxFAQ .accordion .accordion-item .accordion-label p {
+  font-weight: 600;
+  margin: 0;
+}
+
+#boxFAQ .accordion .accordion-item .accordion-label .icon {
+  transition: transform 0.2s ease;
+}
+
+#boxFAQ .accordion .accordion-item .accordion-label .icon.active {
+  transform: rotate(180deg);
+}
+
+#boxFAQ .accordion .accordion-item .accordion-content {
+  font-size: 12px;
+  overflow: hidden;
+  text-align: justify;
+  transition: all 0.2s ease;
+}
+
+#boxFAQ .accordion .accordion-item .accordion-content p {
+  margin-bottom: 10px;
+}
+
+#boxFAQ .accordion .accordion-item .accordion-content ul {
+  margin-bottom: 10px;
+  padding-left: 40px;
+}
+
+#boxFAQ .accordion .accordion-item .accordion-content ul li {
+  list-style: disc;
+}
+
+@media screen and (max-width: 768px) {
+  #boxFAQ {
+    margin: 12px auto;
+  }
+
+  #boxFAQ .title {
+    font-size: 16px;
+  }
+}

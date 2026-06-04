@@ -1,0 +1,118 @@
+.textarea-wrapper .textarea-comment {
+  align-items: flex-end;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  margin-left: auto;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.textarea-wrapper .textarea-comment .textarea {
+  border: 1px solid #cfcfd3;
+  border-radius: 8px;
+  min-height: 50px;
+  min-width: 0 !important;
+  resize: none;
+  width: 100%;
+}
+
+.textarea-wrapper .textarea-comment .textarea::-moz-placeholder {
+  color: #929191;
+  font-size: 13px;
+}
+
+.textarea-wrapper .textarea-comment .textarea::placeholder {
+  color: #929191;
+  font-size: 13px;
+}
+
+.textarea-wrapper .textarea-comment .textarea:focus {
+  caret-color: #d70018;
+}
+
+.textarea-wrapper .textarea-comment .textarea:focus,
+.textarea-wrapper .textarea-comment .textarea:visited {
+  border-color: #52525b;
+  box-shadow: none;
+}
+
+.textarea-wrapper .textarea-comment .textarea:focus::-moz-placeholder,
+.textarea-wrapper .textarea-comment .textarea:visited::-moz-placeholder {
+  color: transparent;
+}
+
+.textarea-wrapper .textarea-comment .textarea:focus::placeholder,
+.textarea-wrapper .textarea-comment .textarea:visited::placeholder {
+  color: transparent;
+}
+
+.textarea-wrapper .textarea-comment button {
+  background-color: #d7000e;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  gap: 4px;
+  height: 50px;
+  padding: 16px;
+  width: 146px;
+}
+
+.textarea-wrapper .textarea-comment button:focus,
+.textarea-wrapper .textarea-comment button:hover {
+  background-color: rgba(215, 0, 14, 0.82);
+  color: #fff;
+}
+
+.textarea-wrapper .textarea-comment button .icon-paper-plane {
+  height: 24px;
+  width: 24px;
+}
+
+.textarea-wrapper .responding-comment {
+  align-items: center;
+  color: #18181b;
+  display: flex;
+  font-size: 12px;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.textarea-wrapper .responding-comment .separate {
+  background: #e4e4e7;
+  border-radius: 4px;
+  height: 4px;
+  width: 4px;
+}
+
+.textarea-wrapper .responding-comment .btn-cancel-reply {
+  font-weight: 500;
+}
+
+@media screen and (max-width: 540px) {
+  .textarea-wrapper .textarea-comment {
+    margin-top: 0;
+  }
+
+  .textarea-wrapper .textarea-comment .textarea {
+    min-height: 40px;
+    padding: 8px;
+  }
+
+  .textarea-wrapper .textarea-comment .textarea::-moz-placeholder {
+    align-items: center;
+    display: flex;
+    line-height: 24px;
+  }
+
+  .textarea-wrapper .textarea-comment .textarea::placeholder {
+    align-items: center;
+    display: flex;
+    line-height: 24px;
+  }
+
+  .textarea-wrapper .textarea-comment button {
+    height: 40px;
+    width: 100px;
+  }
+}

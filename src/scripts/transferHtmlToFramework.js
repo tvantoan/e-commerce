@@ -230,8 +230,7 @@ function processFile(filePath) {
 
 function main() {
   console.log(`Starting transformation in: ${ROOT_DIR}`);
-
-  processFile(path.resolve(ROOT_DIR, "components/home/ImageSlider.tsx"));
+  processFile(path.resolve(ROOT_DIR, "app/test/page.tsx"));
   console.log("Done.");
 }
 

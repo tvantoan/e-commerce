@@ -1,13 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
-// import SideBar from "@/components/layout/SideBar";
-// import TopBar from "@/components/layout/TopBar";
-// import Footer from "@/components/layout/Footer";
 import { Plus_Jakarta_Sans } from "next/font/google";
-import { cookies } from "next/headers";
-import Image from "next/image";
-import Header from "@/components/layout/Header";
-import Footer from "@/components/layout/Footer";
+import RouteChangeResetter from "@/components/RouteChangeResetter";
 
 export const metadata: Metadata = {
   title: "E-Commerce",
@@ -17,7 +11,7 @@ const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   weight: ["200", "300", "400", "500", "600", "700", "800"],
 });
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
@@ -44,6 +38,7 @@ export default async function RootLayout({
         className={`min-h-screen w-full ${plusJakarta.className}`}
         style={{ WebkitTextFillColor: "inherit" }}
       >
+        <RouteChangeResetter />
         {children}
       </body>
     </html>
